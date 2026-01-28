@@ -9,5 +9,5 @@ composer install --no-dev --optimize-autoloader
 npm install
 npm run build
 
-# Run database migrations (optional: only if DB is ready)
-# php artisan migrate --force
+# Run database migrations
+php artisan migrate --force
